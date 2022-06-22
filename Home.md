@@ -1,1 +1,1 @@
-Welcome to the DREAMLIGHT-CINEMAS wiki!
+Welcome to the ```DREAMLIGHT CINEMAS``` wiki!
