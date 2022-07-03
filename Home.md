@@ -1,4 +1,4 @@
 Welcome to the ```DREAMLIGHT CINEMAS``` wiki!
 
-- **[Installation](https://github.com/techies03/DREAMLIGHT-CINEMAS/wiki/Installation)**
+- **[Import](https://github.com/techies03/DREAMLIGHT-CINEMAS/wiki/Import)**
 - **[Improve code quality](https://www.youtube.com/c/MediaMalaysia/videos?view=0&sort=p&flow=grid)**
